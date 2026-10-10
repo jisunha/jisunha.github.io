@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="하지선 Jisun Ha · 시니어케어 마케팅 · 소비자 데이터 분석 포트폴리오">
+<title>Jisun Ha Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@600;700&display=swap">
+<style>
+/* Layout: one calm reading column, left-aligned like a case file; numbers set in mono as the subject's own evidence */
+:root {
+  --bg: #f4f6f4;
+  --surface: #ffffff;
+  --ink: #18272a;
+  --muted: #56666a;
+  --line: #d9e0de;
+  --accent: #1e6b66;
+  --accent-soft: #e2efed;
+  --mark: #b9771a;
+  --display: "Noto Serif KR", "Nanum Myeongjo", Georgia, serif;
+  --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111a1b; --surface: #182425; --ink: #e6eeec; --muted: #9db0ad;
+    --line: #2a3a3b; --accent: #6cc0b7; --accent-soft: #1d3634; --mark: #e2a94e;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111a1b; --surface: #182425; --ink: #e6eeec; --muted: #9db0ad;
+  --line: #2a3a3b; --accent: #6cc0b7; --accent-soft: #1d3634; --mark: #e2a94e;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.7; }
+.wrap { max-width: 920px; margin: 0 auto; padding-inline: 20px; padding-block: 24px 72px; }
+[data-lang="ko"] .en, [data-lang="en"] .ko { display: none !important; }
+
+/* top bar */
+.bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.bar .tag { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--surface); }
+.toggle button { font: 500 13px var(--body); border: 0; background: transparent; color: var(--muted); padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+.toggle button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* hero */
+.hero { padding-block: 48px 40px; }
+.hero h1 { font-family: var(--display); font-size: clamp(40px, 7vw, 64px); line-height: 1.1; margin: 0 0 12px; letter-spacing: -.01em; }
+.hero .role { font-size: 18px; font-weight: 500; color: var(--accent); margin: 0 0 18px; }
+.hero .lede { max-width: 62ch; color: var(--muted); margin: 0; font-size: 17px; text-wrap: pretty; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 36px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stat { padding: 20px 16px 18px 0; min-width: 0; }
+.stat + .stat { padding-left: 20px; border-left: 1px solid var(--line); }
+.stat .num { font-family: var(--mono); font-size: clamp(26px, 4.4vw, 38px); font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.stat .num em { font-style: normal; color: var(--mark); }
+.stat .lbl { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+
+/* sections */
+section { padding-block: 44px 8px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+h2 { font-family: var(--display); font-size: clamp(26px, 4vw, 32px); line-height: 1.3; margin: 0 0 14px; text-wrap: balance; }
+h3 { font-size: 17px; margin: 0 0 6px; font-weight: 600; }
+p { margin: 0 0 12px; }
+.muted { color: var(--muted); }
+
+/* case study */
+.case-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 20px; }
+.case-head .when { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; list-style: none; padding: 0; margin: 0 0 24px; counter-reset: s; }
+.steps li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; min-width: 0; counter-increment: s; }
+.steps li::before { content: "0" counter(s); display: block; font-family: var(--mono); font-size: 12px; color: var(--mark); margin-bottom: 6px; }
+.steps li p { font-size: 14.5px; color: var(--muted); margin: 0; }
+.kw { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.kw span { font-size: 12.5px; background: var(--accent-soft); color: var(--accent); padding: 2px 9px; border-radius: 4px; }
+
+.slot { border: 1.5px dashed var(--mark); border-radius: 10px; padding: 28px 20px; text-align: center; background: var(--surface); }
+.slot .t { font-weight: 600; margin-bottom: 4px; }
+.slot .d { font-size: 14px; color: var(--muted); margin: 0; }
+.slot .ph { font-family: var(--mono); font-size: 12px; color: var(--mark); letter-spacing: .06em; text-transform: uppercase; margin-bottom: 10px; }
+.chart-fig { margin: 0; }
+.chart-fig img { display: block; width: 100%; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.chart-fig .slot, .chart-fig.empty img, .chart-fig.empty figcaption { display: none; }
+.chart-fig.empty .slot { display: block; }
+.chart-fig figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.card .link-out { margin-top: 12px; font-size: 14px; }
+.link-out { display: inline-flex; gap: 6px; align-items: center; margin-top: 16px; color: var(--accent); font-weight: 500; text-decoration: none; border-bottom: 1px solid currentColor; }
+
+/* research */
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px; min-width: 0; }
+.card .status { font-family: var(--mono); font-size: 12px; color: var(--mark); margin-bottom: 8px; }
+.card p { font-size: 14.5px; color: var(--muted); margin: 0 0 10px; }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.pills span { font-size: 12.5px; border: 1px solid var(--line); padding: 1px 9px; border-radius: 999px; color: var(--muted); }
+
+/* path */
+.path { list-style: none; padding: 0; margin: 8px 0 0; position: relative; }
+.path li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+.path li:last-child { border-bottom: 1px solid var(--line); }
+.path .yr { font-family: var(--mono); font-size: 13.5px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
+.path .what { font-weight: 600; }
+.path .where { font-size: 14.5px; color: var(--muted); }
+.path .sector { display: inline-block; font-size: 11.5px; font-family: var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-left: 6px; }
+.path li.now .yr { color: var(--mark); }
+.thread { margin-top: 18px; padding: 16px 18px; background: var(--accent-soft); border-radius: 10px; font-size: 15px; }
+
+/* skills */
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.grid3 > div { min-width: 0; }
+.grid3 ul { list-style: none; padding: 0; margin: 0; }
+.grid3 li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.grid3 h3 { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-bottom: 8px; }
+
+/* contact */
+.contact { margin-top: 56px; padding: 28px 24px; border-radius: 12px; background: var(--ink); color: var(--bg); }
+.contact h2 { color: var(--bg); margin-bottom: 6px; }
+.contact p { opacity: .8; margin-bottom: 18px; }
+.rows { display: grid; gap: 10px; }
+.row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.row .k { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .65; width: 70px; }
+.row .v { font-size: 16px; user-select: all; word-break: break-all; min-width: 0; }
+.row a.v { color: inherit; }
+.copy { font: 500 12px var(--body); background: transparent; color: inherit; border: 1px solid currentColor; opacity: .75; border-radius: 6px; padding: 3px 10px; cursor: pointer; }
+.copy:hover { opacity: 1; }
+
+@media (max-width: 720px) {
+  .steps, .cards, .grid3 { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr; }
+  .stat, .stat + .stat { padding: 14px 0; border-left: 0; }
+  .stat + .stat { border-top: 1px solid var(--line); }
+  .path li { grid-template-columns: 1fr; gap: 2px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .toggle button { transition: background .15s, color .15s; }
+}
+</style>
+</head>
+<body>
+
+<div class="wrap" id="top">
+  <div class="bar">
+    <span class="tag"><span class="ko">포트폴리오</span><span class="en">Portfolio</span> · 2026</span>
+    <div class="toggle" role="group" aria-label="Language">
+      <button type="button" id="btn-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="btn-en" data-set="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <h1><span class="ko">하지선</span><span class="en">Jisun Ha</span></h1>
+    <p class="role">
+      <span class="ko">시니어케어 마케팅 · 소비자 데이터 분석</span>
+      <span class="en">Senior Care Marketing · Consumer Data Analysis</span>
+    </p>
+    <p class="lede">
+      <span class="ko">요양원 마케팅을 혼자 맡아 광고비 없이 상담 1,000건 이상을 만들었습니다. 그 경험에서 생긴 질문, 즉 "보호자는 무엇을 보고 요양원을 고르는가"를 지금 경희대 산업경영공학 석사 과정에서 데이터로 풀고 있습니다. 한국어와 영어로 일합니다.</span>
+      <span class="en">I took on a nursing home's marketing alone and brought in 1,000+ consultation inquiries without spending on ads. The question that work raised, what families look for when choosing a nursing home, is what I now study with data in my M.S. at Kyung Hee University. I work in Korean and English.</span>
+    </p>
+    <div class="stats">
+      <div class="stat">
+        <div class="num"><em>~160K</em></div>
+        <div class="lbl"><span class="ko">블로그 일 최대 노출 수</span><span class="en">Peak daily blog impressions</span></div>
+      </div>
+      <div class="stat">
+        <div class="num">1,000+</div>
+        <div class="lbl"><span class="ko">누적 상담 건수 (2022–현재)</span><span class="en">Consultation inquiries since 2022</span></div>
+      </div>
+      <div class="stat">
+        <div class="num">₩0</div>
+        <div class="lbl"><span class="ko">유료 광고비</span><span class="en">Paid advertising spend</span></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="case">
+    <p class="eyebrow"><span class="ko">대표 사례</span><span class="en">Case study</span></p>
+    <div class="case-head">
+      <h2><span class="ko">라온힐 요양원 온라인 마케팅</span><span class="en">Laonheal Nursing Home marketing</span></h2>
+      <span class="when"><span class="ko">마케팅 담당 · 2022.02 – 현재</span><span class="en">Marketing Coordinator · Feb 2022 – present</span></span>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3><span class="ko">상황</span><span class="en">Situation</span></h3>
+        <p><span class="ko">정원 41명의 지역 요양원. 광고 예산 없이 보호자에게 시설을 알려야 했습니다.</span><span class="en">A 41-resident local nursing home that needed to reach families with no advertising budget.</span></p>
+      </li>
+      <li>
+        <h3><span class="ko">방법</span><span class="en">Approach</span></h3>
+        <p><span class="ko">보호자가 실제로 검색하는 지역 키워드를 찾아 공략하고, 시설 일상 기록과 요양원 선택 정보 글을 함께 운영했습니다. 매주 노출·키워드 지표를 보고 다음 글을 정했습니다.</span><span class="en">Found the local keywords families actually search, then paired daily-life posts with guides on choosing a facility. Reviewed impressions and keyword data weekly to plan the next posts.</span></p>
+        <div class="kw"><span>화성 요양원</span><span>경기도 요양원 추천</span><span>요양원 선택 가이드</span><span>노인 돌봄 서비스</span></div>
+      </li>
+      <li>
+        <h3><span class="ko">결과</span><span class="en">Result</span></h3>
+        <p><span class="ko">블로그 일 최대 노출 약 16만 회, 누적 상담 1,000건 이상. 시설은 만실을 유지하고 있습니다.</span><span class="en">Peak of about 160K daily impressions and 1,000+ consultation inquiries. The facility has stayed at full occupancy.</span></p>
+      </li>
+    </ol>
+
+    <!--
+      [상담 건수 그래프 넣는 법]
+      1. 그래프 이미지를 images 폴더에 consult-chart.png 라는 이름으로 올리세요.
+      2. 그러면 아래 자리에 자동으로 그래프가 나타나요. (이미지가 없으면 안내 칸이 보여요)
+    -->
+    <figure class="chart-fig" id="consult-chart">
+      <img src="images/consult-chart.png" alt="연도별 상담 건수 그래프 / Consultation inquiries by year"
+           onerror="this.closest('figure').classList.add('empty')">
+      <div class="slot">
+        <div class="ph"><span class="ko">그래프 자리</span><span class="en">Chart placeholder</span></div>
+        <div class="t"><span class="ko">연도별 상담 건수 추이</span><span class="en">Consultation inquiries by year</span></div>
+        <p class="d"><span class="ko">images/consult-chart.png 파일을 올리면 여기에 표시됩니다.</span><span class="en">Upload images/consult-chart.png to show the chart here.</span></p>
+      </div>
+      <figcaption><span class="ko">연도별 블로그 경유 상담 건수</span><span class="en">Consultation inquiries from the blog, by year</span></figcaption>
+    </figure>
+
+    <a class="link-out" href="https://blog.naver.com/laonheal0607" target="_blank" rel="noopener">
+      <span class="ko">운영 중인 블로그 보기</span><span class="en">See the live blog</span> ↗
+    </a>
+  </section>
+
+  <section id="research">
+    <p class="eyebrow"><span class="ko">연구</span><span class="en">Research</span></p>
+    <h2><span class="ko">현장의 질문을 데이터로</span><span class="en">Field questions, answered with data</span></h2>
+    <div class="cards">
+      <article class="card">
+        <div class="status"><span class="ko">2026 발표 예정</span><span class="en">Expected 2026</span></div>
+        <h3><span class="ko">한국 요양원 소비자는 무엇을 중시하는가</span><span class="en">What do consumers seek in a nursing home in South Korea?</span></h3>
+        <p><span class="ko">소비자 설문과 선호 모델링으로 보호자가 요양원을 고를 때 중시하는 요인을 분석합니다. 마케팅 현장에서 직접 본 질문에서 출발했습니다.</span><span class="en">Uses a consumer survey and preference modeling to find the factors families weigh when choosing a facility. It started from questions I saw first-hand in marketing.</span></p>
+        <div class="pills"><span>Survey</span><span>Preference modeling</span><span>R</span><span>Python</span></div>
+      </article>
+      <article class="card">
+        <div class="status"><span class="ko">진행 중</span><span class="en">In progress</span></div>
+        <h3><span class="ko">저가 소매점이 지역 상권에 미치는 영향</span><span class="en">How budget retail stores affect local commercial districts</span></h3>
+        <p><span class="ko">카드 거래 데이터로 저가 소매점 입점 전후 주변 상권의 매출 변화를 통계 모델링합니다.</span><span class="en">Models changes in nearby district sales before and after budget stores open, using credit card transaction data.</span></p>
+        <div class="pills"><span>Transaction data</span><span>Statistical modeling</span><span>R</span><span>Python</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <p class="eyebrow"><span class="ko">분석 프로젝트</span><span class="en">Projects</span></p>
+    <h2><span class="ko">직접 해본 데이터 분석</span><span class="en">Hands-on data analysis</span></h2>
+    <div class="cards">
+      <!--
+        [프로젝트 추가하는 법]
+        아래 <article> ... </article> 한 덩어리를 통째로 복사해서 바로 밑에 붙여넣고,
+        제목·설명·태그·링크만 바꾸면 카드가 하나 늘어나요.
+        다 끝난 프로젝트는 status를 "완료 / Done"으로 바꾸세요.
+      -->
+      <article class="card">
+        <div class="status"><span class="ko">준비 중</span><span class="en">Coming soon</span></div>
+        <h3><span class="ko">요양원 블로그 마케팅 성과 분석</span><span class="en">Nursing home blog marketing analysis</span></h3>
+        <p><span class="ko">블로그 노출수와 상담 데이터를 정리해, 어떤 키워드와 콘텐츠가 상담으로 이어졌는지 분석합니다.</span><span class="en">Analyzes blog impressions and inquiry data to see which keywords and posts led to consultations.</span></p>
+        <div class="pills"><span>R</span><span>Python</span><span>Marketing analytics</span></div>
+        <!-- 완성되면 아래 줄의 주소를 GitHub 저장소 주소로 바꾸고 주석을 풀어주세요 -->
+        <!-- <a class="link-out" href="https://github.com/jisunha/blog-analysis" target="_blank" rel="noopener"><span class="ko">코드 보기</span><span class="en">View code</span> ↗</a> -->
+      </article>
+      <article class="card">
+        <div class="status"><span class="ko">준비 중</span><span class="en">Coming soon</span></div>
+        <h3><span class="ko">전국 장기요양기관 공공데이터 분석</span><span class="en">Korea long-term care facilities: public data analysis</span></h3>
+        <p><span class="ko">지역별 요양시설 수와 정원을 고령 인구와 비교해, 시설이 부족한 지역을 찾아봅니다.</span><span class="en">Compares facility counts and capacity with the elderly population by region to find underserved areas.</span></p>
+        <div class="pills"><span>SQL</span><span>R</span><span>Public data</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="path">
+    <p class="eyebrow"><span class="ko">경력</span><span class="en">Career path</span></p>
+    <h2><span class="ko">사람을 돌보는 일에서 데이터로</span><span class="en">From caring for people to reading their data</span></h2>
+    <ol class="path">
+      <li class="now">
+        <div class="yr">~2027.02</div>
+        <div><div class="what"><span class="ko">산업경영공학 석사</span><span class="en">M.S., Industrial &amp; Management Engineering</span><span class="sector">Data</span></div><div class="where"><span class="ko">경희대학교 · 졸업 예정</span><span class="en">Kyung Hee University · expected</span></div></div>
+      </li>
+      <li class="now">
+        <div class="yr">2022 –</div>
+        <div><div class="what"><span class="ko">마케팅 담당</span><span class="en">Marketing Coordinator</span><span class="sector">Healthcare</span></div><div class="where"><span class="ko">라온힐 요양원 · 마케팅, 급여, 4대보험</span><span class="en">Laonheal Nursing Home · marketing, payroll, social insurance</span></div></div>
+      </li>
+      <li>
+        <div class="yr">2021 – 2023</div>
+        <div><div class="what"><span class="ko">행정 담당</span><span class="en">Administrator</span><span class="sector">Education</span></div><div class="where"><span class="ko">브리티시 에듀케이션 코리아 · 행정 총괄, 학부모 소통</span><span class="en">British Education Korea · operations, parent communication</span></div></div>
+      </li>
+      <li>
+        <div class="yr">2018 – 2020</div>
+        <div><div class="what"><span class="ko">국제법무팀 법무 보조</span><span class="en">Paralegal, International Legal Affairs</span><span class="sector">Legal</span></div><div class="where"><span class="ko">MK 로그룹 · 한·영 통번역, 비자 업무</span><span class="en">MK Law Group · translation, visa coordination</span></div></div>
+      </li>
+      <li>
+        <div class="yr">2014 – 2022</div>
+        <div><div class="what"><span class="ko">유아 영어교사</span><span class="en">Early Childhood English Teacher</span><span class="sector">Education</span></div><div class="where"><span class="ko">미국 펜실베이니아 및 한국 (비연속)</span><span class="en">Pennsylvania, USA and Korea (intermittent)</span></div></div>
+      </li>
+      <li>
+        <div class="yr">2011 – 2016</div>
+        <div><div class="what"><span class="ko">유아교육 전문학사 · 인간서비스·재활학 학사</span><span class="en">A.A. Early Childhood Education · B.S. Human Services &amp; Rehabilitation</span><span class="sector">USA</span></div><div class="where">Montgomery County Community College · Penn State University</div></div>
+      </li>
+    </ol>
+    <p class="thread">
+      <span class="ko">분야는 달랐지만 하는 일은 같았습니다. 보호자와 고객의 이야기를 듣고, 두 언어 사이를 잇고, 필요한 것을 정리해 전달하는 일입니다. 지금은 그 일을 데이터로 더 정확하게 하려고 합니다.</span>
+      <span class="en">The sectors changed, but the work stayed the same: listening to families and clients, bridging two languages, and turning what people need into clear action. Now I do that work with data.</span>
+    </p>
+  </section>
+
+  <section id="skills">
+    <p class="eyebrow"><span class="ko">역량</span><span class="en">Skills</span></p>
+    <div class="grid3">
+      <div>
+        <h3><span class="ko">데이터</span><span class="en">Data</span></h3>
+        <ul><li>R</li><li>Python</li><li><span class="ko">통계 모델링</span><span class="en">Statistical modeling</span></li><li><span class="ko">소비자 선호 모델링</span><span class="en">Consumer preference modeling</span></li><li><span class="ko">설문 설계</span><span class="en">Survey design</span></li></ul>
+      </div>
+      <div>
+        <h3><span class="ko">마케팅</span><span class="en">Marketing</span></h3>
+        <ul><li><span class="ko">네이버 블로그 SEO</span><span class="en">Naver Blog SEO</span></li><li><span class="ko">키워드 분석</span><span class="en">Keyword research</span></li><li><span class="ko">콘텐츠 기획</span><span class="en">Content strategy</span></li><li>Instagram</li><li><span class="ko">카카오톡 채널</span><span class="en">KakaoTalk Channel</span></li></ul>
+      </div>
+      <div>
+        <h3><span class="ko">자격 · 언어</span><span class="en">Credentials</span></h3>
+        <ul><li><span class="ko">사회복지사</span><span class="en">Social Worker (Korea)</span></li><li><span class="ko">간호조무사</span><span class="en">Certified Nursing Assistant (Korea)</span></li><li><span class="ko">보육교사</span><span class="en">Early Childhood Teaching (Korea)</span></li><li><span class="ko">한국어 모국어 · 영어 유창</span><span class="en">Korean native · English fluent</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2><span class="ko">연락처</span><span class="en">Get in touch</span></h2>
+    <p><span class="ko">경기도 화성시 · 재택·유연근무 가능</span><span class="en">Hwaseong-si, Gyeonggi-do, Korea · open to remote and flexible work</span></p>
+    <div class="rows">
+      <div class="row"><span class="k">Email</span><span class="v" id="v-mail">jisunha1124@gmail.com</span><button type="button" class="copy" data-copy="v-mail"><span class="ko">복사</span><span class="en">Copy</span></button></div>
+      <div class="row"><span class="k">Phone</span><span class="v" id="v-tel">+82 10-5021-3613</span><button type="button" class="copy" data-copy="v-tel"><span class="ko">복사</span><span class="en">Copy</span></button></div>
+      <div class="row"><span class="k">GitHub</span><a class="v" href="https://github.com/jisunha" target="_blank" rel="noopener">github.com/jisunha</a></div>
+      <div class="row"><span class="k">Blog</span><a class="v" href="https://blog.naver.com/laonheal0607" target="_blank" rel="noopener">blog.naver.com/laonheal0607</a></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  function setLang(l) {
+    root.setAttribute('data-lang', l);
+    root.setAttribute('lang', l);
+    document.getElementById('btn-ko').setAttribute('aria-pressed', l === 'ko');
+    document.getElementById('btn-en').setAttribute('aria-pressed', l === 'en');
+    try { localStorage.setItem('jh-lang', l); } catch (e) {}
+  }
+  var start = 'ko';
+  if (location.hash === '#en') start = 'en';
+  else if (location.hash !== '#ko') { try { start = localStorage.getItem('jh-lang') || 'ko'; } catch (e) {} }
+  setLang(start);
+  document.querySelectorAll('[data-set]').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-set')); });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = document.getElementById(b.getAttribute('data-copy'));
+      var text = el.textContent.trim();
+      function done() { var o = b.innerHTML; b.textContent = root.getAttribute('data-lang') === 'en' ? 'Copied' : '복사됨'; setTimeout(function () { b.innerHTML = o; }, 1400); }
+      function fallback() { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+      try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
