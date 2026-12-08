@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jisun Ha — CV</title>
+<style>
+body{margin:0;background:#fff;color:#222;font:15px/1.6 Pretendard,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+nav{display:flex;gap:20px;padding-top:20px;padding-bottom:20px;font-size:14px}
+nav a{text-decoration:none}nav .name{margin-right:auto;font-weight:700}
+header{padding:32px 0 8px}h1{margin:0;font-size:28px}header p{margin:6px 0;color:#555}
+header .links a{margin-right:14px;font-size:14px}
+h2{margin:44px 0 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8b929c}
+.item{display:grid;grid-template-columns:100px 1fr;margin-bottom:18px}
+.date{font:12px/2 ui-monospace,Consolas,monospace;color:#8b929c}
+.title{font-weight:600;font-size:16px;line-height:1.45}
+.sub{color:#666;font-size:14px}
+ul{margin:4px 0 0;padding-left:18px;font-size:14px}
+.tag{display:inline-block;border:1px solid;border-radius:6px;padding:0 6px;margin-left:6px;font-size:12px;line-height:1.7}
+.oral{color:#b4333a}.best{color:#a67c1a}
+footer{margin-top:56px;padding-top:20px;padding-bottom:40px;border-top:1px solid #eee;color:#8b929c;font-size:13px}
+@media(max-width:560px){.item{grid-template-columns:1fr}}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.gallery img{width:100%;border:1px solid #e5e5e5;border-radius:8px}
+#photos .gallery:empty::after{content:"사진 준비 중";color:#8b929c;font-size:14px}
+/* layout */
+.wrap{max-width:712px}
+nav{border-bottom:1px solid #e8e8e8;padding-top:26px;padding-bottom:22px}
+nav a{color:#7a808a}nav .name,nav .on{color:#1a1a1a;font-weight:600}
+header{display:flex;align-items:center;gap:28px;padding:44px 0 36px}
+header p{color:#666;font-size:16px}header .links a{color:#666;text-decoration:none}
+#avatar{width:148px;height:148px;border-radius:50%;object-fit:cover;flex:none}
+#avatar:not([src]){display:none}
+section{border-top:1px solid #e8e8e8;padding:4px 0 16px}
+h2{margin:28px 0 16px}
+footer{margin-top:0}
+@media(max-width:560px){header{flex-direction:column;text-align:center}}
+.en{display:none}body.lang-en .en{display:inline}body.lang-en .ko{display:none}
+#lang{border:1px solid #ddd;background:none;border-radius:14px;padding:2px 10px;font:12px/1.6 inherit;color:#7a808a;cursor:pointer}
+</style></head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a class="name" href="index.html">Jisun Ha</a>
+  <a class="on" href="index.html">CV</a>
+  <a href="photos.html">Photos</a>
+  <button id="lang" type="button" contenteditable="false" onclick="document.body.classList.toggle('lang-en')">한국어 / English</button>
+</nav>
+
+<header>
+  <img id="avatar" alt="프로필 사진">
+  <div>
+  <h1>Jisun Ha</h1>
+  <p class="ko">하지선</p>
+  <div class="links">
+    <a href="mailto:jisunha@khu.ac.kr">jisunha@khu.ac.kr</a>
+  </div>
+  </div>
+</header>
+
+<!-- ===== Research Interests ===== -->
+<section>
+  <h2><span class="ko">연구 관심분야</span><span class="en">Research Interests</span></h2>
+  <p><span class="ko">데이터 분석</span><span class="en">Data Analysis</span></p>
+</section>
+
+<!-- ===== Education ===== -->
+<section>
+  <h2><span class="ko">학력</span><span class="en">Education</span></h2>
+  <div class="item">
+    <div class="date">2025 –</div>
+    <div>
+      <div class="title"><span class="ko">산업경영공학 석사과정</span><span class="en">M.S. in Industrial and Management Engineering</span></div>
+      <div><span class="ko">경희대학교 대학원 (2027년 2월 졸업예정)</span><span class="en">Kyung Hee University (expected Feb. 2027)</span></div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2015 – 2016</div>
+    <div>
+      <div class="title"><span class="ko">재활·휴먼서비스 학사</span><span class="en">Bachelor's in Rehabilitation and Human Services</span></div>
+      <div><span class="ko">펜실베이니아 주립대학교</span><span class="en">The Pennsylvania State University</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Research Experience ===== -->
+<section>
+  <h2><span class="ko">연구 경력</span><span class="en">Research Experience</span></h2>
+  <div class="item">
+    <div class="date">2026.09 –<br><span class="ko">재직중</span><span class="en">Present</span></div>
+    <div>
+      <div class="title"><span class="ko">성균관대학교 데이터기반인텔리전스연구실</span><span class="en">Data-Based Intelligence Lab, Sungkyunkwan University</span></div>
+      <div class="sub"><span class="ko">연구원</span><span class="en">Researcher</span></div>
+      <ul><li><span class="ko">폐배터리 재활용 기술 개발 효과 측정을 위한 CGE 모델링 방법론 구축 및 결과 도출, 현대경제연구원</span><span class="en">Built a CGE modeling method and results to measure the effects of battery recycling technology development, Hyundai Research Institute</span></li><li><span class="ko">완충저류시설 설치 촉진을 위한 로드맵 마련, 한국환경연구원</span><span class="en">Roadmap to promote installation of buffer storage facilities, Korea Environment Institute</span></li><li><span class="ko">소상공인 경제생태계 연구센터, 인하대학교</span><span class="en">Research Center for the Small Business Economic Ecosystem, Inha University</span></li></ul>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2025.02 –<br>2026.08</div>
+    <div>
+      <div class="title"><span class="ko">경희대학교 기술경영연구실</span><span class="en">Technology Management Lab, Kyung Hee University</span></div>
+      <div class="sub"><span class="ko">연구원</span><span class="en">Researcher</span></div>
+      <ul><li><span class="ko">신용카드 거래 데이터로 저가 매장 진입이 지역 상권에 미치는 영향 분석 (이중차분법)</span><span class="en">Analyzed the effect of low-price store entry on local commercial districts with credit card data (difference-in-differences)</span></li><li><span class="ko">소비자 설문 설계 및 이산선택실험(DCE) 기반 Mixed Logit 분석 (소비자 선호도 연구)</span><span class="en">Consumer survey design and mixed logit analysis based on a discrete choice experiment</span></li><li><span class="ko">석유화학 및 정유산업 탄소중립 기술 온실가스 감축량 평가기술, 한국환경산업기술원</span><span class="en">GHG reduction assessment for carbon-neutral technologies in petrochemicals and refining, KEITI</span></li><li><span class="ko">철강산업 탄소중립 기술 온실가스 감축량 평가기술, 한국환경산업기술원</span><span class="en">GHG reduction assessment for carbon-neutral technologies in steel, KEITI</span></li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Work Experience · 경력 ===== -->
+<section>
+  <h2><span class="ko">경력</span><span class="en">Work Experience</span></h2>
+  <div class="item">
+    <div class="date">2022.02 –<br>2026.05</div>
+    <div>
+      <div class="title"><span class="ko">라온힐요양원</span><span class="en">Laonheal Nursing Home</span></div>
+      <div class="sub"><span class="ko">복지팀 사원</span><span class="en">Staff, Welfare Team</span></div>
+      <ul><li><span class="ko">시설 운영 지원 및 온라인 마케팅 담당</span><span class="en">Facility operations support and online marketing</span></li><li><span class="ko">고객 니즈를 데이터화하여 네이버 블로그·인스타그램·카카오톡 채널 안내 콘텐츠 기획·운영</span><span class="en">Turned customer needs into data to plan and run Naver Blog, Instagram and KakaoTalk Channel content</span></li><li><span class="ko">지역 검색 키워드 중심의 블로그 마케팅 운영, 노출·키워드 주간 점검</span><span class="en">Local-search keyword blog marketing with weekly impression and keyword reviews</span></li></ul>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2022.08 –<br>2024.08</div>
+    <div>
+      <div class="title"><span class="ko">British Education Korea</span><span class="en">British Education Korea</span></div>
+      <div class="sub"><span class="ko">행정 관리 사원</span><span class="en">Administrative Staff</span></div>
+      <ul><li><span class="ko">국제교육기관 내 행정 업무, 번역 및 통역</span><span class="en">Administration, translation and interpreting at an international education institute</span></li><li><span class="ko">유아 영어 학습 프로그램 기획</span><span class="en">Planned early childhood English learning programs</span></li></ul>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2018.07 –<br>2020.02</div>
+    <div>
+      <div class="title"><span class="ko">법무법인MK</span><span class="en">MK Law Firm</span></div>
+      <div class="sub"><span class="ko">국제법무팀 사원 팀원</span><span class="en">International Legal Team</span></div>
+      <ul><li><span class="ko">한국/미국 법률 상담 통역 및 문서 한·영 번역</span><span class="en">Korea–US legal consultation interpreting and Korean–English document translation</span></li><li><span class="ko">고객 맞춤형 미국 비자 발급 프로세스 진행</span><span class="en">Handled tailored US visa application processes</span></li><li><span class="ko">법률 상담 질의응답 콘텐츠 및 고객 세미나 기획</span><span class="en">Planned legal Q&amp;A content and client seminars</span></li></ul>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2014.01 –<br>2014.12</div>
+    <div>
+      <div class="title"><span class="ko">Play and Learn (미국 펜실베이니아)</span><span class="en">Play and Learn (Pennsylvania, USA)</span></div>
+      <div class="sub"><span class="ko">사원</span><span class="en">Teacher</span></div>
+      <ul><li><span class="ko">인턴 프로세스 수료 후 미국 현지 유치원 정식 교사 근무</span><span class="en">Completed an internship, then worked as a full-time kindergarten teacher</span></li><li><span class="ko">미국 문화와 교육 환경을 반영한 학습 프로세스 기획 및 운영</span><span class="en">Planned and ran learning programs reflecting US culture and education</span></li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Marketing & Content ===== -->
+<section>
+  <h2><span class="ko">마케팅 · 블로그 운영</span><span class="en">Marketing &amp; Content</span></h2>
+  <div class="item">
+    <div class="date">2022.02 –<br>2026.05</div>
+    <div>
+      <div class="title"><span class="ko">라온힐요양원 네이버 블로그 운영</span><span class="en">Naver Blog management, Laonheal Nursing Home</span></div>
+      <ul><li><span class="ko">지역 검색 키워드 중심의 콘텐츠 기획·작성</span><span class="en">Planned and wrote content around local search keywords</span></li><li><span class="ko">노출·키워드를 매주 점검하며 운영 개선</span><span class="en">Improved operations through weekly impression and keyword reviews</span></li><li><span class="ko">인스타그램·카카오톡 채널 안내 콘텐츠 운영</span><span class="en">Ran Instagram and KakaoTalk Channel content</span></li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Working Papers ===== -->
+<section>
+  <h2><span class="ko">진행 중인 논문</span><span class="en">Working Papers</span></h2>
+  <div class="item">
+    <div class="date"><span class="ko">진행 중</span><span class="en">In progress</span></div>
+    <div>
+      <div class="title">What Do Consumers Seek in Nursing Homes? Key Determinants of Nursing Home Choice</div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date"><span class="ko">진행 중</span><span class="en">In progress</span></div>
+    <div>
+      <div class="title"><span class="ko">신용카드 빅데이터를 활용한 저가형 소매점의 상권 효과 분석</span><span class="en">Analyzing the Effects of Low-Price Retail Stores on Local Commercial Districts Using Credit Card Big Data</span></div>
+      <div class="sub"><span class="ko">석사 학위논문</span><span class="en">Master's thesis</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Conference Presentations ===== -->
+<section>
+  <h2><span class="ko">학술대회 발표</span><span class="en">Conference Presentations</span></h2>
+  <!-- 발표를 추가하려면 아래 <div class="item"> 부터 짝이 맞는 </div> 까지 복사해서 붙여넣기 -->
+  <div class="item">
+    <div class="date">2026.12</div>
+    <div>
+      <div class="title"><span class="ko">신용카드 빅데이터를 활용한 저가형 소매점의 상권 효과 분석: 신규입점, 상품군확대, 폐점을 중심으로</span><span class="en">Effects of Low-Price Retail Stores on Local Commercial Districts Using Credit Card Big Data: Store Openings, Product Line Expansion and Closures</span></div>
+      <div><span class="ko">하지선</span><span class="en">Jisun Ha</span></div>
+      <div class="sub"><span class="ko">소상공인정책학회</span><span class="en">Conference on Small Business Policy</span> <span class="tag oral">Oral</span></div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2026.11</div>
+    <div>
+      <div class="title"><span class="ko">신용카드 빅데이터를 활용한 저가형 소매점의 상권 효과 분석</span><span class="en">Analyzing the Effects of Low-Price Retail Stores on Local Commercial Districts Using Credit Card Big Data</span></div>
+      <div class="sub ko">Analyzing the Effects of Low-Price Retail Stores on Local Commercial Districts Using Credit Card Big Data</div>
+      <div><span class="ko">하지선, 신정우 (교신저자)</span><span class="en">Jisun Ha, Jungwoo Shin (corresponding author)</span></div>
+      <div class="sub"><span class="ko">2026 한국혁신학회 추계학술대회, 연세대학교</span><span class="en">2026 Korea Society of Innovation Fall Conference, Yonsei University</span> <span class="tag best">Best Paper</span></div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2025</div>
+    <div>
+      <div class="title">What Do Consumers Seek in Nursing Homes? Key Determinants of Nursing Home Choice</div>
+      <div><span class="ko">하지선</span><span class="en">Jisun Ha</span></div>
+      <div class="sub"><span class="ko">2025 한국혁신학회</span><span class="en">2025 Korea Society of Innovation Conference</span> <span class="tag oral">Oral</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Awards &amp; Honors ===== -->
+<section>
+  <h2><span class="ko">수상</span><span class="en">Awards &amp; Honors</span></h2>
+  <div class="item">
+    <div class="date">2026.11</div>
+    <div>
+      <div class="title"><span class="ko">최우수논문상</span><span class="en">Best Paper Award</span></div>
+      <div class="sub"><span class="ko">한국혁신학회 추계학술대회</span><span class="en">Korea Society of Innovation, Fall Conference</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Research Projects ===== -->
+<section>
+  <h2><span class="ko">연구과제</span><span class="en">Research Projects</span></h2>
+  <div class="item">
+    <div class="date">2026 –</div>
+    <div>
+      <div class="title"><span class="ko">폐배터리 재활용 기술 개발 효과 측정을 위한 CGE 모델링</span><span class="en">CGE modeling of the effects of battery recycling technology development</span></div>
+      <div class="sub"><span class="ko">현대경제연구원</span><span class="en">Hyundai Research Institute</span></div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2026 –</div>
+    <div>
+      <div class="title"><span class="ko">완충저류시설 설치 촉진을 위한 로드맵 마련</span><span class="en">Roadmap to promote installation of buffer storage facilities</span></div>
+      <div class="sub"><span class="ko">한국환경연구원</span><span class="en">Korea Environment Institute</span></div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2026 –</div>
+    <div>
+      <div class="title"><span class="ko">소상공인 경제생태계 연구센터</span><span class="en">Research Center for the Small Business Economic Ecosystem</span></div>
+      <div class="sub"><span class="ko">인하대학교</span><span class="en">Inha University</span></div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2025 – 2026</div>
+    <div>
+      <div class="title"><span class="ko">석유화학 및 정유산업 탄소중립 기술 온실가스 감축량 평가기술</span><span class="en">GHG reduction assessment: petrochemical and refining industries</span></div>
+      <div class="sub"><span class="ko">한국환경산업기술원</span><span class="en">Korea Environmental Industry &amp; Technology Institute</span></div>
+    </div>
+  </div>
+  <div class="item">
+    <div class="date">2025 – 2026</div>
+    <div>
+      <div class="title"><span class="ko">철강산업 탄소중립 기술 온실가스 감축량 평가기술</span><span class="en">GHG reduction assessment: steel industry</span></div>
+      <div class="sub"><span class="ko">한국환경산업기술원</span><span class="en">Korea Environmental Industry &amp; Technology Institute</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>jisunha@khu.ac.kr</footer>
+
+</div>
+
+
+<script>if(location.hash==='#en')document.body.classList.add('lang-en')</script>
+</body></html>
